@@ -50,6 +50,22 @@ Because both the customer app and the admin dashboard consume the same Laravel R
 
 ---
 
+## Demo
+
+<div align="center">
+
+### Experience AURA in Action
+
+<a href="https://drive.google.com/file/d/10r-dXmvVjzlq58OGqkR5mV3Xx920tHkX/view?usp=sharing">
+  <img src="docs/screenshots/home.png" alt="AURA App Demo" width="800" />
+</a>
+
+**▶ Watch the Full Application Demo**
+
+</div>
+
+---
+
 ## Features
 
 ### Customer App (This Repository)
